@@ -29,6 +29,6 @@ nilai_siswa.pop("Anomali")
 print("\nDictionary nilai siswa:", nilai_siswa)
 
 # Ganti key dictionary (ubah nama siswa)
-nilai_siswa["Reza Ganteng"] = nilai_siswa.pop("Reza")
+nilai_siswa["Reza_Ganteng"] = nilai_siswa.pop("Reza")
 print("Dictionary setelah ganti nama key:", nilai_siswa)
 
